@@ -4,7 +4,7 @@
 
 ## 【1】 安裝xampp(Apache + php + phpMyAdmin)
 ### 1-1. 下載(php>7)
-apachefriends.org/zh_tw/download.html
+[https://www.apachefriends.org/zh_tw/download.html](https://www.apachefriends.org/zh_tw/download.html)
 ### 1-2. 選擇以下選項
 ![](https://i.imgur.com/j7KaI6V.png)
 ### 1-3. 開啟Apach和php

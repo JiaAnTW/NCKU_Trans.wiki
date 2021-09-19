@@ -330,11 +330,7 @@ DB_PASSWORD=secret
 ```
 php artisan serve
 ```
-第一次執行時可能會出現以下錯誤:
-```
-RuntimeException No application encryption key has been specified.
-```
-請執行以下指令後，再重新執行`php artisan serve`即可
+第一次執行時可能會出現以下錯誤:`RuntimeException No application encryption key has been specified.`。請執行以下指令後，再重新執行`php artisan serve`即可
 ```
 php artisan key:generate
 ```

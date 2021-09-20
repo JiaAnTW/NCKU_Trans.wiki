@@ -184,10 +184,6 @@ CREATE TABLE `users` (
 -- 資料表的匯出資料 `users`
 --
 
-INSERT INTO `users` (`id`, `name`, `email`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
-(1, 'nckutrans', 'nckutrans@gmail.com', '$2y$10$7qD3k4wqkL.UNsKBi6I7dupPeVKwHZwn9RdLcptzylLvkkuYOr3M.', 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL25ja3VzdHVkeS5jb20vYXBpL3Bvc3QvdXNlci9sb2dpbiIsImlhdCI6MTYzMDkzMzI4OCwiZXhwIjoxNjMwOTM2ODg4LCJuYmYiOjE2MzA5MzMyODgsImp0aSI6ImV6T3hSd0pld0ZLNjMyNmsiLCJzdWIiOjEsInBydiI6Ijg3ZTBhZjFlZjlmZDE1ODEyZmRlYzk3MTUzYTE0ZTBiMDQ3NTQ2YWEifQ.I4AWJTFTPpvLlBi14BJWx1IbtJQzo9ecvTmWX5xBxzo', '2019-03-14 14:59:47', '2021-09-06 13:01:28'),
-(2, 'nckustudyAdmin', 'nckustudy@gmail.com', '$2y$10$bkTsc7HzbU/QbP.sne8d3.eIjK.CyendpscXP7QejsJkjBGwtHFXa', 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL25ja3VzdHVkeS5jb20vYXBpL3Bvc3QvdXNlci9sb2dpbiIsImlhdCI6MTYzMTA1OTczNiwiZXhwIjoxNjMxMDYzMzM2LCJuYmYiOjE2MzEwNTk3MzYsImp0aSI6Ikd1RDRJc2g4U3JBOXN0UDkiLCJzdWIiOjIsInBydiI6Ijg3ZTBhZjFlZjlmZDE1ODEyZmRlYzk3MTUzYTE0ZTBiMDQ3NTQ2YWEifQ.TF6s3IfKyKadnTkvOO4C2v4fKc414fveeCVTpEvGAvs', '2021-09-02 13:03:29', '2021-09-08 00:08:56');
-
 --
 -- 資料表索引 `college`
 --

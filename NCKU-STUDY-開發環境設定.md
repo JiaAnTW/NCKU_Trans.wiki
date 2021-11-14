@@ -20,259 +20,6 @@
 ### 1-6. 名稱為`nckutrans`，密碼隨便
 ![](https://i.imgur.com/4nivKaX.png)
 
-### 1-7. 在nckutrans資料庫執行以下SQL
-```sql
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-SET time_zone = "+00:00";
-
-CREATE TABLE `college` (
-  `id` int(11) NOT NULL,
-  `name` text COLLATE utf8mb4_unicode_ci,
-  `english` text COLLATE utf8mb4_unicode_ci NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- 資料表的匯出資料 `college`
---
-
-INSERT INTO `college` (`id`, `name`, `english`) VALUES
-(1, '文學院', 'LIB'),
-(2, '理學院', 'SCE'),
-(3, '工學院', 'ENG'),
-(4, '管理學院', 'MAN'),
-(5, '醫學院', 'MC'),
-(6, '社會科學院', 'SOC'),
-(7, '電資學院', 'EECS'),
-(8, '規設院', 'CPD'),
-(9, '生科院', 'BIO'),
-(10, '其他', 'NON');
-
--- --------------------------------------------------------
-
---
--- 資料表結構 `department`
---
-
-CREATE TABLE `department` (
-  `id` int(11) NOT NULL,
-  `name` text COLLATE utf8mb4_unicode_ci,
-  `college` text COLLATE utf8mb4_unicode_ci
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- 資料表的匯出資料 `department`
---
-
-INSERT INTO `department` (`id`, `name`, `college`) VALUES
-(1, '中文系', '文學院'),
-(2, '外文系', '文學院'),
-(3, '數學系', '理學院'),
-(4, '台文系', '文學院'),
-(5, '物理系', '理學院'),
-(6, '化學系', '理學院'),
-(7, '地科系', '理學院'),
-(8, '光電系', '理學院'),
-(9, '機械系', '工學院'),
-(10, '化工系', '工學院'),
-(11, '材料系', '工學院'),
-(12, '資源系', '工學院'),
-(13, '土木系', '工學院'),
-(14, '水利系', '工學院'),
-(15, '工科系', '工學院'),
-(16, '系統系', '工學院'),
-(17, '航太系', '工學院'),
-(18, '環工系', '工學院'),
-(19, '測量系', '工學院'),
-(20, '醫工系', '工學院'),
-(21, '能源學程', '工學院'),
-(22, '工資系', '管理學院'),
-(23, '交管系', '管理學院'),
-(24, '企管系', '管理學院'),
-(25, '統計系', '管理學院'),
-(26, '會計系', '管理學院'),
-(27, '醫學系', '醫學院'),
-(28, '牙醫系', '醫學院'),
-(29, '醫技系', '醫學院'),
-(30, '護理系', '醫學院'),
-(31, '職治系', '醫學院'),
-(32, '物治系', '醫學院'),
-(33, '藥學系', '醫學院'),
-(34, '政治系', '社會科學院'),
-(35, '經濟系', '社會科學院'),
-(36, '法律系', '社會科學院'),
-(37, '心理系', '社會科學院'),
-(38, '電機系', '電資學院'),
-(39, '資訊系', '電資學院'),
-(40, '建築系', '規設院'),
-(41, '都計系', '規設院'),
-(42, '工設系', '規設院'),
-(43, '生科系', '生科院'),
-(44, '生技系', '生科院'),
-(45, '不分系', '其他'),
-(46, '歷史系', '文學院');
-
--- --------------------------------------------------------
-
---
--- 資料表結構 `major`
---
-
-CREATE TABLE `major` (
-  `id` int(11) NOT NULL,
-  `category` varchar(256) CHARACTER SET utf8mb4 NOT NULL DEFAULT '轉系',
-  `rank_1` text NOT NULL,
-  `rank_2` text NOT NULL,
-  `year` int(3) NOT NULL,
-  `score` float NOT NULL,
-  `isPass` varchar(10) NOT NULL DEFAULT 'true',
-  `out_maj` text NOT NULL,
-  `in_maj` text NOT NULL,
-  `department` text CHARACTER SET utf16 NOT NULL,
-  `comment` text CHARACTER SET utf8mb4 NOT NULL,
-  `confirm` varchar(7) NOT NULL DEFAULT 'false'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8;
-
--- --------------------------------------------------------
-
---
--- 資料表結構 `migrations`
---
-
-CREATE TABLE `migrations` (
-  `id` int(10) UNSIGNED NOT NULL,
-  `migration` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `batch` int(11) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- --------------------------------------------------------
-
---
--- 資料表結構 `standard`
---
-
-CREATE TABLE `standard` (
-  `id` int(11) NOT NULL,
-  `year` int(11) DEFAULT NULL,
-  `link` text COLLATE utf8mb4_unicode_ci
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- 資料表的匯出資料 `standard`
---
-
-INSERT INTO `standard` (`id`, `year`, `link`) VALUES
-(1, 108, 'http://reg.acad.ncku.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelUxTDNCMFlWOHhNVFV6TmpSZk1qSTBNekkwTWw4M01UVTVOQzV3WkdZPQ==&fname=DGGGROTSYWQO41XX50LKSWHGB030WTLOKLB0XSXSA1ZTXWTSZWUSYSDGLOLKFGOKSSWWDH15A40405JG34MOTSRL34B0ICMKA1YTXWTSWSEC30QKUS54WXFCMKPOCDNLDGA0SW14RKJG35GC1434GG10LP51QPSWA0DCHCA034OKSTUSIC44GD254410RKGDVWXS543520ROQOHCQPUX04QPDCMKJCB4YSGGKLQKYWWW0101VSTWWTHGDCTW25LKFGB0UW10GGFDA0VSKPNO1145');
-
--- --------------------------------------------------------
-
---
--- 資料表結構 `users`
---
-
-CREATE TABLE `users` (
-  `id` int(10) UNSIGNED NOT NULL,
-  `name` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `email` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `password` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `remember_token` text COLLATE utf8mb4_unicode_ci,
-  `created_at` timestamp NULL DEFAULT NULL,
-  `updated_at` timestamp NULL DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- 資料表的匯出資料 `users`
---
-
---
--- 資料表索引 `college`
---
-ALTER TABLE `college`
-  ADD PRIMARY KEY (`id`);
-
---
--- 資料表索引 `department`
---
-ALTER TABLE `department`
-  ADD PRIMARY KEY (`id`);
-
---
--- 資料表索引 `major`
---
-ALTER TABLE `major`
-  ADD PRIMARY KEY (`id`);
-
---
--- 資料表索引 `major_qa`
---
-ALTER TABLE `major_qa`
-  ADD PRIMARY KEY (`id`);
-
---
--- 資料表索引 `migrations`
---
-ALTER TABLE `migrations`
-  ADD PRIMARY KEY (`id`);
-
---
--- 資料表索引 `standard`
---
-ALTER TABLE `standard`
-  ADD PRIMARY KEY (`id`);
-
---
--- 資料表索引 `users`
---
-ALTER TABLE `users`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `users_email_unique` (`email`);
-
---
--- 在匯出的資料表使用 AUTO_INCREMENT
---
-
---
--- 使用資料表 AUTO_INCREMENT `college`
---
-ALTER TABLE `college`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
---
--- 使用資料表 AUTO_INCREMENT `department`
---
-ALTER TABLE `department`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=47;
---
--- 使用資料表 AUTO_INCREMENT `major`
---
-ALTER TABLE `major`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=135;
---
--- 使用資料表 AUTO_INCREMENT `major_qa`
---
-ALTER TABLE `major_qa`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
---
--- 使用資料表 AUTO_INCREMENT `migrations`
---
-ALTER TABLE `migrations`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT;
---
--- 使用資料表 AUTO_INCREMENT `standard`
---
-ALTER TABLE `standard`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
---
--- 使用資料表 AUTO_INCREMENT `users`
---
-ALTER TABLE `users`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-
-```
-![](https://i.imgur.com/MTgki5W.png)
-
 ## 【2】安裝composer
 https://getcomposer.org/download/
 windows系統請重新開機
@@ -313,13 +60,37 @@ composer self-update --1
 ```
 npm i
 ```
-
-### 5-4. 複製專案中的`.env.sample`，重新命名為`.env`後，把以下欄位`=`後改為在phpMyAdmin所設定的值
+## 【6】初始化資料庫
+### 6-1. 拉取遠端develop branch的最新版本
+```
+git add remote upstream git@github.com:JiaAnTW/NCKU_Trans.git
+git checkout -b develop
+git pull upstream develop
+```
+### 6-2. 複製專案中的`.env.sample`，重新命名為`.env`後，把以下欄位`=`後改為在phpMyAdmin所設定的值
 ```
 DB_DATABASE=homestead
 DB_USERNAME=homestead
 DB_PASSWORD=secret
 ```
+### 6-3. 將`.env`以下欄位`=`後改為在你想設定的值
+```
+DISCORD_WEBHOOK=請看此教學Part.8
+
+ADMIN_NAME=管理員名稱
+ADMIN_EMAIL=管理員登入用email
+ADMIN_PASSWORD=管理員登入用密碼
+```
+### 6-4. 在專案執行下面兩個指令
+- 建立需要的資料表
+```
+php artisan migrate
+```
+- 建立預設的資料
+```
+php artisan db:seed
+```
+
 ## 【6】開發
 分別執行以下的指令後，網頁會運作在`http://127.0.0.1:8000`
 ### 後端
@@ -339,6 +110,14 @@ npm run watch
 ```
 npm run prod
 ```
+
+## 【8】(非必要)Discord webhook怎麼拿?
+![](https://i.imgur.com/QgpYKyy.png)
+
+![](https://i.imgur.com/foQAhGL.png)
+
+![](https://i.imgur.com/kZPwdbK.png)
+
 ## 常見問題
 ### Q: 打開`http://127.0.0.1:8000`一直轉圈圈?
 請確認你使用的Apache和MySQL正在運作中，且MySQL執行於3306 port。以此教學為例，請確認xampp開啟中並將Apache和MySQL設為start。

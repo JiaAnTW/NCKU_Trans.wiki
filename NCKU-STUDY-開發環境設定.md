@@ -116,7 +116,7 @@ npm run prod
 
 ![](https://i.imgur.com/foQAhGL.png)
 
-![](https://i.imgur.com/kZPwdbK.png)
+![](https://i.imgur.com/qAAW3Om.png)
 
 ## 【常見問題】
 ### Q: 打開`http://127.0.0.1:8000`一直轉圈圈?

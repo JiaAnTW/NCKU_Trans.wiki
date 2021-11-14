@@ -2,7 +2,7 @@
 
 
 
-## 【1】 安裝xampp(Apache + php + phpMyAdmin)
+## 【Part.1】 安裝xampp(Apache + php + phpMyAdmin)
 ### 1-1. 下載(php>7)
 [https://www.apachefriends.org/zh_tw/download.html](https://www.apachefriends.org/zh_tw/download.html)
 ### 1-2. 選擇以下選項
@@ -20,20 +20,20 @@
 ### 1-6. 名稱為`nckutrans`，密碼隨便
 ![](https://i.imgur.com/4nivKaX.png)
 
-## 【2】安裝composer
+## 【Part.2】安裝composer
 https://getcomposer.org/download/
 windows系統請重新開機
-## 【3】安裝node.js LTS
+## 【Part.3】安裝node.js LTS
 https://nodejs.org/zh-tw/download/
 windows系統請重新開機
 
-## 【4】安裝git
+## 【Part.4】安裝git
 ### 安裝
 https://git-scm.com/downloads
 ### 設定
 https://git-scm.com/book/zh-tw/v2/%E9%96%8B%E5%A7%8B-%E5%88%9D%E6%AC%A1%E8%A8%AD%E5%AE%9A-Git
 
-## 【5】專案設定
+## 【Part.5】專案設定
 ### 5-1. 下載專案
 https://github.com/JiaAnTW/NCKU_Trans
 ![](https://i.imgur.com/gThzdiR.png)
@@ -60,7 +60,7 @@ composer self-update --1
 ```
 npm i
 ```
-## 【6】初始化資料庫
+## 【Part.6】初始化資料庫
 ### 6-1. 拉取遠端develop branch的最新版本
 ```
 git add remote upstream git@github.com:JiaAnTW/NCKU_Trans.git
@@ -75,7 +75,7 @@ DB_PASSWORD=secret
 ```
 ### 6-3. 將`.env`以下欄位`=`後改為在你想設定的值
 ```
-DISCORD_WEBHOOK=請看此教學Part.8
+DISCORD_WEBHOOK=請看此教學Part.9
 
 ADMIN_NAME=管理員名稱
 ADMIN_EMAIL=管理員登入用email
@@ -91,7 +91,7 @@ php artisan migrate
 php artisan db:seed
 ```
 
-## 【6】開發
+## 【Part.7】開發
 分別執行以下的指令後，網頁會運作在`http://127.0.0.1:8000`
 ### 後端
 ```
@@ -106,12 +106,12 @@ php artisan key:generate
 npm run watch
 ```
 
-## 【7】打包
+## 【Part.8】打包
 ```
 npm run prod
 ```
 
-## 【8】(非必要)Discord webhook怎麼拿?
+## 【Part.9】(非必要)Discord webhook怎麼拿?
 ![](https://i.imgur.com/QgpYKyy.png)
 
 ![](https://i.imgur.com/foQAhGL.png)

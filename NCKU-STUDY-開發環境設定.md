@@ -118,7 +118,7 @@ npm run prod
 
 ![](https://i.imgur.com/kZPwdbK.png)
 
-## 常見問題
+## 【常見問題】
 ### Q: 打開`http://127.0.0.1:8000`一直轉圈圈?
 請確認你使用的Apache和MySQL正在運作中，且MySQL執行於3306 port。以此教學為例，請確認xampp開啟中並將Apache和MySQL設為start。
 

@@ -7,7 +7,7 @@
 [https://www.apachefriends.org/zh_tw/download.html](https://www.apachefriends.org/zh_tw/download.html)
 ### 1-2. 選擇以下選項
 ![](https://i.imgur.com/j7KaI6V.png)
-### 1-3. 開啟Apach和php
+### 1-3. 開啟Apache和php
 ![](https://i.imgur.com/aCMC8mx.png)
 ### 1-4. 開啟phpMyAdmin
 ![](https://i.imgur.com/zt4n75f.png)

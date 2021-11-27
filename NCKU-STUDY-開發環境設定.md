@@ -35,7 +35,9 @@ https://git-scm.com/book/zh-tw/v2/%E9%96%8B%E5%A7%8B-%E5%88%9D%E6%AC%A1%E8%A8%AD
 
 ## 【Part.5】專案設定
 ### 5-1. 下載專案
-https://github.com/JiaAnTW/NCKU_Trans
+```
+git clone git@github.com:JiaAnTW/NCKU_Trans.git
+```
 ![](https://i.imgur.com/gThzdiR.png)
 ### 5-2. 安裝php相關套件
 ```

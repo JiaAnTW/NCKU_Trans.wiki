@@ -65,7 +65,7 @@ npm i
 ## 【Part.6】初始化資料庫
 ### 6-1. 拉取遠端develop branch的最新版本
 ```
-git add remote upstream git@github.com:JiaAnTW/NCKU_Trans.git
+git remote add upstream git@github.com:JiaAnTW/NCKU_Trans.git
 git checkout -b develop
 git pull upstream develop
 ```

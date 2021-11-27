@@ -90,6 +90,7 @@ php artisan migrate
 ```
 - 建立預設的資料
 ```
+composer dump-autoload
 php artisan db:seed
 ```
 

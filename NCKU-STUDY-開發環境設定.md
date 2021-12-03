@@ -1,6 +1,6 @@
 # NCKU STUDY 開發環境設定
 
-##
+## Basic requirement
 - PHP: 7.3.30
 - MySQL: 5.0.12
 - Node.js: 14.17.6

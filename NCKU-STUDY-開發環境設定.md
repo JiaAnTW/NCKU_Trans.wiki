@@ -5,6 +5,7 @@
 - MySQL: 5.0.12
 - Node.js: 14.17.6
 - Composer: 1.10.22
+- Apache: 2.4.48
 
 ## 【Part.1】 安裝xampp(Apache + php + phpMyAdmin)
 ### 1-1. 下載(php>7)

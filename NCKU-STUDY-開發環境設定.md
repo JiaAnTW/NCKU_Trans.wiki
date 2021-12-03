@@ -1,6 +1,9 @@
 # NCKU STUDY 開發環境設定
 
-
+##
+- PHP: 7.3.30
+- MySQL: 5.0.12
+- Node.js: 14.17.6
 
 ## 【Part.1】 安裝xampp(Apache + php + phpMyAdmin)
 ### 1-1. 下載(php>7)

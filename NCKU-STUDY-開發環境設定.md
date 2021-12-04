@@ -85,9 +85,9 @@ DB_PASSWORD=secret
 ```
 DISCORD_WEBHOOK=請看此教學Part.9
 
-ADMIN_NAME=管理員名稱
-ADMIN_EMAIL=管理員登入用email
-ADMIN_PASSWORD=管理員登入用密碼
+ADMIN_NAME=後臺介面管理員名稱
+ADMIN_EMAIL=後臺介面管理員登入用email
+ADMIN_PASSWORD=後臺介面管理員登入用密碼(請使用你看得懂的，不需要和DB密碼一樣)
 ```
 ### 6-4. 在專案執行下面兩個指令
 - 建立需要的資料表

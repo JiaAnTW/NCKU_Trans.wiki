@@ -129,5 +129,11 @@ npm run prod
 
 ## 【常見問題】
 ### Q: 打開`http://127.0.0.1:8000`一直轉圈圈?
-請確認你使用的Apache和MySQL正在運作中，且MySQL執行於3306 port。以此教學為例，請確認xampp開啟中並將Apache和MySQL設為start。
+1. 請確認你使用的Apache和MySQL正在運作中，且MySQL執行於3306 port。以此教學為例，請確認xampp開啟中並將Apache和MySQL設為start。
+2. 查看後端回傳的錯誤訊息，若為`In Connection.php line 1262: Class 'PDO' not found`，請運行以下指令
+```
+yum install php-pdo
+yum install php-pdo_mysql
 
+service httpd restart
+```

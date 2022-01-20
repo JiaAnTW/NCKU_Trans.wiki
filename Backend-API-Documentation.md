@@ -5,6 +5,7 @@
 /api/get/study
 ```
 **Response**
+
 心得排序是依照建立時間從最新到最舊
 
 |Name       | Type  | Description|

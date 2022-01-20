@@ -10,15 +10,81 @@
 |Name       | Type  | Description|
 |-----------|-------|------------|
 | data      | Array | 所有通用心得資料 |
-| id        | Integer | 通用心得的 uuid |
-| title     | String | 心得標題 |
-| content   | String | 心得內文 |
-| timestamp | UNIX time | 心得建立時間 |
-| category  | Array | 此心得所有分類項目 |
-| - id        | Integer | 項目的 uuid |
-| - name      | String | 分類項目名稱 |
-| statistic | Array | 此心得所有統計數據資料 |
-| - id        | Integer | 統計數據的 uuid |
-| - name      | String | 統計數據名稱 |
-| - value     | String | 統計數據數值 |
+| - id        | Integer | 通用心得的 uuid |
+| - title     | String | 心得標題 |
+| - content   | String | 心得內文 |
+| - timestamp | UNIX time | 心得建立時間 |
+| - category  | Array | 此心得所有分類項目 |
+| -- id        | Integer | 項目的 uuid |
+| -- name      | String | 分類項目名稱 |
+| - statistic | Array | 此心得所有統計數據資料 |
+| --  id        | Integer | 統計數據的 uuid |
+| --  name      | String | 統計數據名稱 |
+| --  value     | String | 統計數據數值 |
 
+<details>
+
+<summary>範例 :</summary>
+<br>
+<pre>
+"data": [
+        {
+            "id": 1,
+            "title": "心得1",
+            "content": "test",
+            "timestamp": 1642662371,
+            "category": [
+                {
+                    "id": 3,
+                    "name": "出國交換"
+                },
+                {
+                    "id": 2,
+                    "name": "QA"
+                }
+            ],
+            "statistic": [
+                {
+                    "id": 1,
+                    "name": "TOEFL",
+                    "value": "110"
+                },
+                {
+                    "id": 2,
+                    "name": "GPA4.3",
+                    "value": "4.2"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "心得2",
+            "content": "test",
+            "timestamp": 1642662371,
+            "category": [
+                {
+                    "id": 4,
+                    "name": "實習"
+                },
+                {
+                    "id": 2,
+                    "name": "QA"
+                }
+            ],
+            "statistic": [
+                {
+                    "id": 3,
+                    "name": "TOEIC",
+                    "value": "700"
+                },
+                {
+                    "id": 3,
+                    "name": "GPA4.3",
+                    "value": "3.7"
+                }
+            ]
+        }
+    ]
+}
+</pre>
+</details>

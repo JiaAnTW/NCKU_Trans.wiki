@@ -23,7 +23,7 @@
 | --  id        | Integer | 統計數據的 uuid |
 | --  name      | String | 統計數據名稱 |
 | --  value     | String | 統計數據數值 |
-| - confirm     | Boolean | 審核結果 |
+| - confirm     | String | 審核結果 |
 
 <details>
 

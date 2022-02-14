@@ -136,17 +136,6 @@ textArea 輸入
 <details>
 <summary>灰色原子物件</summary>
 
-toggle 按鈕
-<pre>
-{
-  title:"",
-  * value: boolean, // 當此值不存在是將會變作普通按鈕，存在即是是否已被點擊
-  * customHandleClick: ()=>{}, // 此函式必需存在，如不存在組合物件見
-  * instance : {},  // 如此按鈕為生成物件使用需傳入此參數以讓handleClick獲取
-  type: 'toggle_button'
-}
-</pre>
-
 toggleArr 按鈕
 <pre>
 {
@@ -174,7 +163,18 @@ toggleArr 按鈕
   selectedStatistic: 0,
   0: {
     //此為toggleArr 按鈕，不同之處為value中起始key必須 >=1
-    //當toggleArr中的button無customHandleClick時必須擁有instance 同時默認產生位置為上一層級
+   value: { 
+      // key>= 0 組合物件有所不同
+     0: {
+        id:"",
+        title:"",
+        * value: boolean, // 當此值不存在是將會變作普通按鈕，存在即是是否已被點擊
+        * customHandleClick: ()=>{}, # 默認產生
+        instance : {}  // 如此按鈕為生成物件使用需傳入此參數以讓handleClick獲取
+    },
+    .
+    .
+    .
   },
   //默認產生位置
   * alertWord: { 不存在則不顯示

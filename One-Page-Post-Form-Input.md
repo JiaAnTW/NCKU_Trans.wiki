@@ -139,7 +139,7 @@ toggle 按鈕
 {
   title:"",
   * value: boolean, // 當此值不存在是將會變作普通按鈕，存在即是是否已被點擊
-  * handleClick: ()=>{}, // 此函式必需存在，如不存在組合物件見
+  * customHandleClick: ()=>{}, // 此函式必需存在，如不存在組合物件見
   * instance : {},  // 如此按鈕為生成物件使用需傳入此參數以讓handleClick獲取
   type: 'toggle_button'
 }
@@ -153,7 +153,7 @@ toggleArr 按鈕
     0: {
         title:"",
         * value: boolean, // 當此值不存在是將會變作普通按鈕，存在即是是否已被點擊
-        * handleClick: ()=>{}, // 此函式必需存在，如不存在組合物件見
+        * customHandleClick: ()=>{}, // 此函式必需存在，如不存在組合物件見
         * instance : {}  // 如此按鈕為生成物件使用需傳入此參數以讓handleClick獲取
     },
     .
@@ -165,21 +165,21 @@ toggleArr 按鈕
 </details>
 <details>
 <summary>組合物件</summary>
-輸入層與toggle按鈕綁定（基於toggle_button_group、toggle_button原子物件以及redux-store【action：TOGGLE_STATIS_DATA】組合而成)
+輸入層與toggle按鈕之area綁定（基於toggle_button_group、toggle_button原子物件以及redux-store【action：TOGGLE_STATIS_DATA】組合而成)
 <pre>
 {
-  // 其他類型物件不可為數字，否則有幾率發生錯誤
+  // 此組合物件不建議加入自定義原子物件(有幾率出錯)，即獨立一區
   selectedStatistic: 0,
   0: {
     //此為toggleArr 按鈕，不同之處為value中起始key必須 >=1
-    //當toggleArr中的button無handleClick時必須擁有instance 同時默認產生位置為上一層級
+    //當toggleArr中的button無customHandleClick時必須擁有instance 同時默認產生位置為上一層級
   },
   //默認產生位置
-  alertWord: { 
-    value: '',
-    type: 'label',
-    color: '',
-    align: '',
+  * alertWord: { 不存在則不顯示
+      value: '',
+      type: 'label',
+      color: '',
+      align: '',
   },
 }
 </pre>

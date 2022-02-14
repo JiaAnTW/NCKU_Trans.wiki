@@ -7,7 +7,7 @@
   id: -1,
   confirm: false,
   pageMap:{
-    //此層級為分頁（subPage）並且key需從 1 開始（key >= 0）
+    //此層級為分頁（subPage）並且key需從 1 開始（key >= 1）
     1:{
       //此層級為組合物件層key可從0開始
       0:{

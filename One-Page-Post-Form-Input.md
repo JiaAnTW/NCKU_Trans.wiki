@@ -172,7 +172,7 @@ toggleArr 按鈕
   selectedStatistic: 0,
   0: {
     //此為toggleArr 按鈕，不同之處為value中起始key必須 >=1
-    //當無handleClick時必須擁有instance 同時默認產生位置為上一層級
+    //當toggleArr中的button無handleClick時必須擁有instance 同時默認產生位置為上一層級
   },
   //默認產生位置
   alertWord: { 

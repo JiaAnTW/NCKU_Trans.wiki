@@ -2,7 +2,8 @@
 ## 通用心得
 ### 目錄
 - 通用心得
-  - [取得所有通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyfromidnumnum-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
+  - [取得已審核通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyfromidnumnum-%E5%8F%96%E5%BE%97%E5%B7%B2%E5%AF%A9%E6%A0%B8%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
+  - [取得所有通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyallfromidnumnum-%E5%8F%96%E5%BE%97%E5%85%A8%E9%83%A8%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
   - [新增通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudy-%E6%96%B0%E5%A2%9E%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
   - [更新某 id 的心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E5%BF%83%E5%BE%97)
   - [更新某 id 的 confirm](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipatchstudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84-confirm)
@@ -18,7 +19,7 @@
   - [更新某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudystatidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
   - [刪除某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apideletestudystatidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
 
-### /api/get/study?from={id}&num={num} (取得所有通用心得)
+### /api/get/study?from={id}&num={num} (取得已審核通用心得)
 - url: `/api/get/study?from={id}&num={num}`
     - from: 從哪個uuid開始，若為空字串，則預設從最新開始
     - num: 要取得的數量
@@ -109,6 +110,32 @@
 }
 </pre>
 </details>
+
+### /api/get/study/all?from={id}&num={num} (取得全部通用心得)
+- url: `/api/get/study/all?from={id}&num={num}`
+    - from: 從哪個uuid開始，若為空字串，則預設從最新開始
+    - num: 要取得的數量
+- request method : GET
+- authorization
+- header: none
+- body: none
+- Response: 心得排序是依照建立時間從最新到最舊
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| data      | Array | 所有通用心得資料 |
+| - id        | Integer | 通用心得的 uuid |
+| - title     | String | 心得標題 |
+| - content   | String | 心得內文 |
+| - timestamp | UNIX time | 心得建立時間 |
+| - category  | Array | 此心得所有分類項目 |
+| -- id        | Integer | 項目的 uuid |
+| -- name      | String | 分類項目名稱 |
+| - statistic | Array | 此心得所有統計數據資料 |
+| --  id        | Integer | 統計數據的 uuid |
+| --  name      | String | 統計數據名稱 |
+| --  value     | String | 統計數據數值 |
+| - confirm     | String | 審核結果 |
 
 ### /api/post/study (新增通用心得)
 - url: `/api/post/study`

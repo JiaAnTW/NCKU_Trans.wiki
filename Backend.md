@@ -7,6 +7,7 @@
 - url: `/api/get/study?from={id}&num={num}`
     - from: 從哪個uuid開始，若為空字串，則預設從最新開始
     - num: 要取得的數量
+- request method : GET
 - header: none
 - body: none
 - Response: 心得排序是依照建立時間從最新到最舊
@@ -96,6 +97,7 @@
 
 ### /api/post/study (新增通用心得)
 - url: `/api/post/study`
+- request method : POST
 - header: 
    - Content-Type: application/json
 - body: 
@@ -107,4 +109,52 @@
 | category | Array(category)| 此心得所有分類項目 |
 | statistic  | Array(statistic) | 此心得所有統計數據資料 |
 
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
 
+### /api/post/study?id={id} (更新某 id 的內容)
+- url: `/api/post/study?id={id}`
+- request method : PUT
+- authorization
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| title     | String | 心得標題 |
+| content   | String | 心得內文 |
+| category | Array(category)| 此心得所有分類項目 |
+| statistic  | Array(statistic) | 此心得所有統計數據資料 |
+| confirm   | String | 審核結果 |
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+### /api/patch/study?id={id} (更新某 id 的 confirm)
+- url: `/api/patch/study?id={id}`
+- request method : PATCH
+- authorization
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| confirm   | String | 審核結果 |
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+### /api/delete/study?id={id} (刪除某 id 的心得)
+- url: `/api/patch/study?id={id}`
+- request method : DELETE
+- authorization 
+- body:
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`

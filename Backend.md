@@ -1,13 +1,13 @@
 # API Documentation
 ## 通用心得
 
-### 取得所有通用心得
-```
-/api/get/study
-```
-**Response**
-
-心得排序是依照建立時間從最新到最舊
+### /api/get/study?from={id}&num={num} (取得所有通用心得)
+- url: `/api/get/study?from={id}&num={num}`
+    - from: 從哪個uuid開始，若沒有給，則預設從最新開始
+    - num: 要取得的數量
+- header: none
+- body: none
+- Response: 心得排序是依照建立時間從最新到最舊
 
 |Name       | Type  | Description|
 |-----------|-------|------------|
@@ -92,9 +92,17 @@
 </pre>
 </details>
 
+### /api/post/study (新增通用心得)
+- url: `/api/post/study`
+- header: 
+   - Content-Type: application/json
+- body: 
 
-
-# Database schema
-
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| title     | String | 心得標題 |
+| content   | String | 心得內文 |
+| category | Array(category)| 此心得所有分類項目 |
+| statistic  | Array(statistic) | 此心得所有統計數據資料 |
 
 

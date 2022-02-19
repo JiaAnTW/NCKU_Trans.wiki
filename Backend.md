@@ -3,6 +3,7 @@
 ### 目錄
 - [/api/get/study](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyfromidnumnum-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
 - [/api/post/study](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudy-%E6%96%B0%E5%A2%9E%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
+
 ### /api/get/study?from={id}&num={num} (取得所有通用心得)
 - url: `/api/get/study?from={id}&num={num}`
     - from: 從哪個uuid開始，若為空字串，則預設從最新開始
@@ -149,12 +150,89 @@
   - 成功 : `{status:success}`
   - 失敗 : `{status:fail}`
 
+
+
 ### /api/delete/study?id={id} (刪除某 id 的心得)
-- url: `/api/patch/study?id={id}`
+- url: `/api/delete/study?id={id}`
 - request method : DELETE
 - authorization 
-- body:
+- header: none
+- body: none
 
 - Response: 
   - 成功 : `{status:success}`
   - 失敗 : `{status:fail}`
+
+### /api/get/studyType (取得所有分類項目)
+- url: `/api/post/studyType`
+- request method : GET
+- header: none
+- body: none
+- Response:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| id        | uuid  | 分類項目 uuid|
+| studyType | String | 分類項目名稱   |
+
+<details>
+
+<summary>範例 :</summary>
+<br>
+<pre>
+[
+    {
+        "id": "06a2b364-fbd1-42ac-b678-39f9c00243df",
+        "name": "出國交換"
+    },
+    {
+        "id": "5cf7cc11-6c51-40ed-a425-67430eb4ff91",
+        "name": "QA"
+    }
+]
+</pre>
+</details>
+
+### /api/post/studyType (新增分類項目)
+- url: `/api/post/studyType`
+- request method : POST
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| studyType | String | 分類項目名稱  |
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+### /api/post/studyType?id={id} (更新某 id 的分類項目)
+- url: `/api/post/studyType?id={id}`
+- request method : PUT
+- authorization
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| studyType | String | 分類項目名稱   |
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+
+### /api/delete/studyType?id={id} (刪除某 id 的分類項目)
+- url: `/api/delete/studyType?id={id}`
+- request method : DELETE
+- authorization 
+- header: none
+- body: none
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+

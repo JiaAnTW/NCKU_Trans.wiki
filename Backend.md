@@ -4,19 +4,19 @@
 - 通用心得
   - [取得所有通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyfromidnumnum-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
   - [新增通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudy-%E6%96%B0%E5%A2%9E%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
-  - [更新某 id 的心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apipoststudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E5%BF%83%E5%BE%97)
-  - [更新某 id 的 confirm](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apipatchstudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84-confirm)
-  - [刪除某 id 的心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apideletestudyidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E5%BF%83%E5%BE%97)
+  - [更新某 id 的心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E5%BF%83%E5%BE%97)
+  - [更新某 id 的 confirm](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipatchstudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84-confirm)
+  - [刪除某 id 的心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apideletestudyidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E5%BF%83%E5%BE%97)
 - 分類項目
-  - [取得所有分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apigetstudytype-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
-  - [新增分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apipoststudytype-%E6%96%B0%E5%A2%9E%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
-  - [更新某 id 的分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apipoststudytypeidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
-  - [刪除某 id 的分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apideletestudytypeidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
+  - [取得所有分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudytype-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
+  - [新增分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudytype-%E6%96%B0%E5%A2%9E%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
+  - [更新某 id 的分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudytypeidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
+  - [刪除某 id 的分類項目](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apideletestudytypeidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E5%88%86%E9%A1%9E%E9%A0%85%E7%9B%AE)
 - 統計項目
-  - [取得所有統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apigetstudystat-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
-  - [新增統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apipoststudystat-%E6%96%B0%E5%A2%9E%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
-  - [更新某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apipoststudystatidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
-  - [刪除某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend/_edit#apideletestudystatidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
+  - [取得所有統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudystat-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
+  - [新增統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudystat-%E6%96%B0%E5%A2%9E%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
+  - [更新某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudystatidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
+  - [刪除某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apideletestudystatidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
 
 ### /api/get/study?from={id}&num={num} (取得所有通用心得)
 - url: `/api/get/study?from={id}&num={num}`

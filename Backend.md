@@ -1,6 +1,6 @@
 # API Documentation
 ## 通用心得
-#### 目錄
+### 目錄
 - [/api/get/study](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyfromidnumnum-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
 - [/api/post/study](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudy-%E6%96%B0%E5%A2%9E%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
 ### /api/get/study?from={id}&num={num} (取得所有通用心得)

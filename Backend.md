@@ -114,7 +114,7 @@
   - 成功 : `{status:success}`
   - 失敗 : `{status:fail}`
 
-### /api/post/study?id={id} (更新某 id 的內容)
+### /api/post/study?id={id} (更新某 id 的心得)
 - url: `/api/post/study?id={id}`
 - request method : PUT
 - authorization
@@ -164,7 +164,7 @@
   - 失敗 : `{status:fail}`
 
 ### /api/get/studyType (取得所有分類項目)
-- url: `/api/post/studyType`
+- url: `/api/get/studyType`
 - request method : GET
 - header: none
 - body: none
@@ -173,7 +173,7 @@
 |Name       | Type  | Description|
 |-----------|-------|------------|
 | id        | uuid  | 分類項目 uuid|
-| studyType | String | 分類項目名稱   |
+| name | String | 分類項目名稱   |
 
 <details>
 
@@ -227,6 +227,103 @@
 
 ### /api/delete/studyType?id={id} (刪除某 id 的分類項目)
 - url: `/api/delete/studyType?id={id}`
+- request method : DELETE
+- authorization 
+- header: none
+- body: none
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+### /api/get/studyStat (取得所有統計資料)
+- url: `/api/get/studyStat`
+- request method : GET
+- header: none
+- body: none
+- Response:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| id        | uuid  | 統計資料 uuid|
+| name | String | 統計資料名稱   |
+| dataType | String | 資料型態，填入下列選項 (int, float, string)|
+| max      | 根據 dataType 設定 | 最大值 |
+| min     | 根據 dataType 設定 | 最小值 |
+
+
+<details>
+
+<summary>範例 :</summary>
+<br>
+<pre>
+[
+    {
+        "id": "0658c36d-09ee-42c8-85c1-2f1dc890ad62",
+        "name": "GPA4.0",
+        "dataType": "float",
+        "max": 4,
+        "min": 0
+    },
+    {
+        "id": "278f2438-ed3a-473d-826e-1f7de67f1908",
+        "name": "TOEIC",
+        "dataType": "int",
+        "max": 990,
+        "min": 0
+    },
+    {
+        "id": "ff92939d-0480-431a-81ea-f2b4fd2ec8db",
+        "name": "GPA4.3",
+        "dataType": "float",
+        "max": 4.3,
+        "min": 0
+    }
+]
+</pre>
+</details>
+
+### /api/post/studyStat (新增統計資料)
+- url: `/api/post/studyStat`
+- request method : POST
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| name | String | 統計資料名稱   |
+| dataType | String | 資料型態，填入下列選項 (int, float, string)|
+| max      | 根據 dataType 設定 | 最大值 |
+| min     | 根據 dataType 設定 | 最小值 |
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+### /api/post/studyStat?id={id} (更新某 id 的統計資料)
+- url: `/api/post/studyStat?id={id}`
+- request method : PUT
+- authorization
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| name | String | 統計資料名稱   |
+| max      | 根據 dataType 設定 | 最大值 |
+| min     | 根據 dataType 設定 | 最小值 |
+
+- 不接受更改 dataType
+
+- Response: 
+  - 成功 : `{status:success}`
+  - 失敗 : `{status:fail}`
+
+
+### /api/delete/studyStat?id={id} (刪除某 id 的統計資料)
+- url: `/api/delete/studyStat?id={id}`
 - request method : DELETE
 - authorization 
 - header: none

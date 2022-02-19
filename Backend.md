@@ -3,7 +3,7 @@
 
 ### /api/get/study?from={id}&num={num} (取得所有通用心得)
 - url: `/api/get/study?from={id}&num={num}`
-    - from: 從哪個uuid開始，若沒有給，則預設從最新開始
+    - from: 從哪個uuid開始，若為空字串，則預設從最新開始
     - num: 要取得的數量
 - header: none
 - body: none

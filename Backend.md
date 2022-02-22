@@ -149,7 +149,10 @@
 | title     | String | 心得標題 |
 | content   | String | 心得內文 |
 | category | Array(category)| 此心得所有分類項目 |
+| - name      | String | 分類項目名稱 |
 | statistic  | Array(statistic) | 此心得所有統計數據資料 |
+| -  name      | String | 統計數據名稱 |
+| -  value     | String | 統計數據數值 |
 
 - Response: 
   - 成功 : `{status:success}`
@@ -246,7 +249,7 @@
 | studyType | String | 分類項目名稱  |
 
 - Response: 
-  - 成功 : `{status:success}`
+  - 成功 : `{status:success,  id: {uuid} }`
   - 失敗 : `{status:fail}`
 
 ### /api/post/studyType?id={id} (更新某 id 的分類項目)
@@ -339,7 +342,7 @@
 | min     | 根據 dataType 設定 | 最小值 |
 
 - Response: 
-  - 成功 : `{status:success}`
+  - 成功 : `{status:success,  id: {uuid} }`
   - 失敗 : `{status:fail}`
 
 ### /api/post/studyStat?id={id} (更新某 id 的統計資料)

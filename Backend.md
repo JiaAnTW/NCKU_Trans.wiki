@@ -246,7 +246,7 @@
 
 |Name       | Type  | Description|
 |-----------|-------|------------|
-| studyType | String | 分類項目名稱  |
+| name | String | 分類項目名稱  |
 
 - Response: 
   - 成功 : `{status:success,  id: {uuid} }`
@@ -262,7 +262,7 @@
 
 |Name       | Type  | Description|
 |-----------|-------|------------|
-| studyType | String | 分類項目名稱   |
+| name | String | 分類項目名稱   |
 
 - Response: 
   - 成功 : `{status:success}`

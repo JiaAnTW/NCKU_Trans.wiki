@@ -172,6 +172,7 @@
 | content   | String | 心得內文 |
 | category | Array(category)| 此心得所有分類項目 |
 | statistic  | Array(statistic) | 此心得所有統計數據資料 |
+| year      | int    | 年份  |
 | confirm   | String | 審核結果 |
 
 - Response: 

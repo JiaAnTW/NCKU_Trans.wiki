@@ -20,7 +20,7 @@
   - [刪除某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apideletestudystatidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
 - 其他統計項目   
   - [取得所有其他統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetotherstat-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
-  - [轉換某 id 的其他統計資料到現有的統計資料表中](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apiposttransformstudystatidid-%E8%BD%89%E6%8F%9B%E6%9F%90-id-%E7%9A%84%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E9%A0%85%E7%9B%AE%E5%88%B0%E7%8F%BE%E6%9C%89%E7%9A%84%E7%B5%B1%E8%A8%88%E9%A0%85%E7%9B%AE%E4%B8%AD)
+  - [轉換某 id 的其他統計資料到現有的統計資料表中](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apiposttransformstudystatidid-%E8%BD%89%E6%8F%9B%E6%9F%90-id-%E7%9A%84%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99%E5%88%B0%E7%8F%BE%E6%9C%89%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99%E4%B8%AD)
 
 ### /api/get/study?from={id}&num={num} (取得已審核通用心得)
 - url: `/api/get/study?from={id}&num={num}`

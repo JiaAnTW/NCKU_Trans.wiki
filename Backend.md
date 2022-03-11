@@ -18,6 +18,9 @@
   - [新增統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudystat-%E6%96%B0%E5%A2%9E%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
   - [更新某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudystatidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
   - [刪除某 id 的統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apideletestudystatidid-%E5%88%AA%E9%99%A4%E6%9F%90-id-%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
+- 其他統計項目   
+  - [取得所有其他統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetotherstat-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
+  - [轉換某 id 的其他統計資料到現有的統計資料表中](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apiposttransformstudystatidid-%E8%BD%89%E6%8F%9B%E6%9F%90-id-%E7%9A%84%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E9%A0%85%E7%9B%AE%E5%88%B0%E7%8F%BE%E6%9C%89%E7%9A%84%E7%B5%B1%E8%A8%88%E9%A0%85%E7%9B%AE%E4%B8%AD)
 
 ### /api/get/study?from={id}&num={num} (取得已審核通用心得)
 - url: `/api/get/study?from={id}&num={num}`
@@ -153,6 +156,9 @@
 | statistic  | Array(statistic) | 此心得所有統計數據資料 |
 | -  name      | String | 統計數據名稱 |
 | -  value     | String | 統計數據數值 |
+| otherStatistic  | Array(otherStatistic) | 此心得其他統計數據資料 |
+| -  name      | String | 其他統計數據名稱 |
+| -  value     | String | 其他統計數據數值 |
 
 - Response: 
   - 成功 : `{status:success}`
@@ -377,4 +383,32 @@
 - Response: 
   - 成功 : `{status:success}`
   - 失敗 : `{status:fail}`
+
+### /api/get/otherStat (取得所有其他統計資料)
+- url: `/api/get/otherStat`
+- request method : GET
+- authorization
+- header: none
+- body: none
+- Response:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| id        | uuid  | 其他統計資料 uuid|
+| name | String | 其他統計資料名稱   |
+| value | String | 其他統計資料結果   |
+| study_id | uuid | 連結 study 的 uuid   |
+
+### /api/post/transformStudyStat?id={id} (轉換某 id 的其他統計資料到現有的統計資料中)
+- url: `/api/post/transformStudyStat`
+- request method : POST
+- authorization
+- header: 
+   - Content-Type: application/json
+- body:
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| transformStudyStat | String | 轉換之後統計資料名稱   |
+
 

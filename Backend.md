@@ -22,11 +22,13 @@
   - [取得所有其他統計資料](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetotherstat-%E5%8F%96%E5%BE%97%E6%89%80%E6%9C%89%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99)
   - [轉換某 id 的其他統計資料到現有的統計資料表中](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apiposttransformstudystatidid-%E8%BD%89%E6%8F%9B%E6%9F%90-id-%E7%9A%84%E5%85%B6%E4%BB%96%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99%E5%88%B0%E7%8F%BE%E6%9C%89%E7%9A%84%E7%B5%B1%E8%A8%88%E8%B3%87%E6%96%99%E4%B8%AD)
 
-### /api/get/study?from={id}&num={num}&p={queryTerms} (取得已審核通用心得)
-- url: `/api/get/study?from={id}&num={num}&p={queryTerms}`
+### /api/get/study?from={id}&num={num}&p={queryTerms}&categoryFilter={id1,id2}&statFilter={id1,id2} (取得已審核通用心得)
+- url: `/api/get/study?from={id}&num={num}&p={queryTerms}&categoryFilter={id1,id2}&statFilter={id1,id2}`&
     - from: 從哪個uuid開始，若為空字串，則預設從最新開始
     - num: 要取得的數量
     - p: 要查詢的字串(會回傳title和content中包含字串的心得)
+    - categoryFilter: 要篩選的類別(以逗點分隔)
+    - statFilter: 要篩選的統計項目(以逗點分隔)
 - request method : GET
 - header: none
 - body: none
@@ -115,11 +117,13 @@
 </pre>
 </details>
 
-### /api/get/study/all?from={id}&num={num}&p={queryTerms} (取得全部通用心得)
-- url: `/api/get/study/all?from={id}&num={num}&p={queryTerms}`
+### /api/get/study/all?from={id}&num={num}&p={queryTerms}&categoryFilter={id1,id2}&statFilter={id1,id2} (取得全部通用心得)
+- url: `/api/get/study/all?from={id}&num={num}&p={queryTerms}&categoryFilter={id1,id2}&statFilter={id1,id2}`
     - from: 從哪個uuid開始，若為空字串，則預設從最新開始
     - num: 要取得的數量
     - p: 要查詢的字串(會回傳title和content中包含字串的心得)
+    - categoryFilter: 要篩選的類別(以逗點分隔)
+    - statFilter: 要篩選的統計項目(以逗點分隔)
 - request method : GET
 - authorization
 - header: none

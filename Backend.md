@@ -40,6 +40,8 @@
 | - id        | Integer | 通用心得的 uuid |
 | - title     | String | 心得標題 |
 | - content   | String | 心得內文 |
+| - year      | Integer | 申請年度 |
+| - major     | String  | 主修科系 |
 | - timestamp | UNIX time | 心得建立時間 |
 | - category  | Array | 此心得所有分類項目 |
 | -- id        | Integer | 項目的 uuid |
@@ -136,6 +138,8 @@
 | - id        | Integer | 通用心得的 uuid |
 | - title     | String | 心得標題 |
 | - content   | String | 心得內文 |
+| - year      | Integer | 申請年度 |
+| - major     | String  | 主修科系 |
 | - timestamp | UNIX time | 心得建立時間 |
 | - category  | Array | 此心得所有分類項目 |
 | -- id        | Integer | 項目的 uuid |
@@ -157,6 +161,8 @@
 |-----------|-------|------------|
 | title     | String | 心得標題 |
 | content   | String | 心得內文 |
+| - year      | Integer | 申請年度 |
+| - major     | String  | 主修科系 |
 | category | Array(category)| 此心得所有分類項目 |
 | - name      | String | 分類項目名稱 |
 | statistic  | Array(statistic) | 此心得所有統計數據資料 |
@@ -182,6 +188,8 @@
 |-----------|-------|------------|
 | title     | String | 心得標題 |
 | content   | String | 心得內文 |
+| - year      | Integer | 申請年度 |
+| - major     | String  | 主修科系 |
 | category | Array(category)| 此心得所有分類項目 |
 | statistic  | Array(statistic) | 此心得所有統計數據資料 |
 | year      | int    | 年份  |

@@ -4,6 +4,7 @@
 - 通用心得
   - [取得已審核通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyfromidnumnum-%E5%8F%96%E5%BE%97%E5%B7%B2%E5%AF%A9%E6%A0%B8%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
   - [取得所有通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyallfromidnumnum-%E5%8F%96%E5%BE%97%E5%85%A8%E9%83%A8%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
+  - [取得通用心得的數據結果](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apigetstudyresultpquerytermscategoryfilterid1id2statfilterid1id2-%E5%8F%96%E5%BE%97%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97%E7%9A%84%E6%95%B8%E6%93%9A%E7%B5%90%E6%9E%9C)
   - [新增通用心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudy-%E6%96%B0%E5%A2%9E%E9%80%9A%E7%94%A8%E5%BF%83%E5%BE%97)
   - [更新某 id 的心得](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipoststudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84%E5%BF%83%E5%BE%97)
   - [更新某 id 的 confirm](https://github.com/JiaAnTW/NCKU_Trans/wiki/Backend#apipatchstudyidid-%E6%9B%B4%E6%96%B0%E6%9F%90-id-%E7%9A%84-confirm)
@@ -149,6 +150,24 @@
 | --  name      | String | 統計數據名稱 |
 | --  value     | String | 統計數據數值 |
 | - confirm     | String | 審核結果 |
+
+### /api/get/study/result?p={queryTerms}&categoryFilter={id1,id2}&statFilter={id1,id2} (取得通用心得的數據結果)
+- url: `/api/get/study/result?p={queryTerms}&categoryFilter={id1,id2}&statFilter={id1,id2}`
+    - p: 要查詢的字串(會統計title和content中包含字串的心得)
+    - categoryFilter: 要篩選的類別(以逗點分隔)
+    - statFilter: 要篩選的統計項目(以逗點分隔)
+- request method : GET
+- header: none
+- body: none
+- Response: 所有統計項目都會統整，若為字串類型則不統計，數據部分回傳空字串
+
+|Name       | Type  | Description|
+|-----------|-------|------------|
+| id        | String | 統計數據的 uuid |
+| name      | String | 統計數據名稱 |
+| average   | Float | 統計數據平均值 |
+| min       | Float or Integer | 統計數據最小值 |
+| count     | Integer | 幾筆心得 |
 
 ### /api/post/study (新增通用心得)
 - url: `/api/post/study`
